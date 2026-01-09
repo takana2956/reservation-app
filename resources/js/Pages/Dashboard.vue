@@ -67,25 +67,20 @@ const chartOptions = {
                     class="bg-white overflow-hidden shadow-sm sm:rounded-lg p-6"
                 >
                     <h3 class="text-lg font-bold mb-4">施設別 予約状況</h3>
-
-
-                            <a 
-            :href="route('admin.reservations.csv')"
-            class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700 text-sm font-bold flex items-center"
-        >
-            <!-- ダウンロードアイコン（SVG） -->
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-            </svg>
-            CSV出力
-        </a>
-                
-
-
-                    <div class="h-64">
-                        <!-- 高さ指定 -->
-                        <Bar :data="chartDataConfig" :options="chartOptions" />
-                    </div>
+                        <a 
+                            :href="route('admin.reservations.csv')"
+                            class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700 text-sm font-bold flex items-center"
+                        >
+                            <!-- ダウンロードアイコン（SVG） -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                            </svg>
+                            CSV出力
+                        </a>
+                        <div class="h-64">
+                            <!-- 高さ指定 -->
+                            <Bar :data="chartDataConfig" :options="chartOptions" />
+                        </div>
                 </div>
 
                 <!-- 一般ユーザー向けメッセージ -->
